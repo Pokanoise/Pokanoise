@@ -4,7 +4,7 @@ I built a reusable game engine library in C#. I also build shaders, tools, and w
 
 At Arizona State University I worked with General Dynamics Mission Systems on [ReportAssist](https://github.com/Pokanoise/ReportAssist), an AI powered, high-assurance workflow that boosts productivity for engineers and technical writers completing engineering documentation, with a human reviewer in control and auditable output across five document types.
 
-My favorite project so far is [Cellular Shading for Organic Topology](https://github.com/Pokanoise/HLSL-Shader-Studies), where I implemented Worley noise in HLSL from scratch for procedural coral, with vertex displacement, fractal octaves, and an L-system generating four coral species. I also wrote a step-by-step implementation guide for the algorithm, linked from that repo, because I want other people to be able to build it too.
+My favorite project so far is [Cellular Shading for Organic Topology](https://github.com/Pokanoise/HLSL-Shader-Studies), where I implemented Worley noise in HLSL from scratch for procedural coral, with vertex displacement, fractal octaves, and an L-system generating four coral species. I also wrote a step-by-step implementation guide for the algorithm, linked from that repo, because I want other people to be able to build it too. [Watch the demo](https://youtu.be/HZu5S9cZ9Pw).
 
 ## What I am into
 - Game engine systems, shaders, and procedural generation
