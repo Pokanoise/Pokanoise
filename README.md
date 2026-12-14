@@ -4,8 +4,11 @@ I built a reusable game engine library in C#. I also build shaders, tools, and w
 
 At Arizona State University I worked with General Dynamics Mission Systems on [ReportAssist](https://github.com/Pokanoise/ReportAssist), an AI powered, high-assurance workflow that boosts productivity for engineers and technical writers completing engineering documentation, with a human reviewer in control and auditable output across five document types.
 
+My favorite project so far is [Cellular Shading for Organic Topology](https://github.com/Pokanoise/HLSL-Shader-Studies), where I implemented Worley noise in HLSL from scratch for procedural coral, with vertex displacement, fractal octaves, and an L-system generating four coral species. I also wrote a step-by-step implementation guide for the algorithm, linked from that repo, because I want other people to be able to build it too.
+
 ## What I am into
 - Game engine systems, shaders, and procedural generation
+- Graphics programming and shader algorithms. I really love simulation
 - Emergent AI behavior in games. I want to work on AI that lives in games, not AI that replaces the people who work on them
 - AI driven workflows, and AI agents becoming a powerful tool to assist engineers in development
 - Evolutionary programming, systems that adapt and surprise you
@@ -17,6 +20,7 @@ At Arizona State University I worked with General Dynamics Mission Systems on [R
 - A tools, engine, or AI programming role in games
 - Going deeper in C++ and systems programming
 - Exploring evolutionary and emergent systems in my own projects
+- Understanding graphics programming and shader algorithms deeply enough to simulate living systems
 - Understanding AI agents deeply enough to build with them and build them well
 - I want to make life easier for those around me
 
