@@ -5,14 +5,17 @@ I built a reusable game engine library in C#. I also build shaders, tools, and w
 ## What I am into
 - Game engine systems, shaders, and procedural generation
 - Emergent AI behavior in games. I want to work on AI that lives in games, not AI that replaces the people who work on them
+- AI driven workflows, and understanding AI agents as they become the new way software gets built
 - Evolutionary programming, systems that adapt and surprise you
 - Tools that help other developers build faster
+- UX and UI that make things accessible for people. I highly value design that anyone can use
 - Computer forensics and security
 
 ## What I am working toward
 - A tools, engine, or AI programming role in games
 - Going deeper in C++ and systems programming
 - Exploring evolutionary and emergent systems in my own projects
+- Understanding AI agents deeply enough to build with them and build them well
 - I want to make life easier for those around me
 
 ## Tools I use
