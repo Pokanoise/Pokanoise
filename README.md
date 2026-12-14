@@ -2,7 +2,7 @@ Hi, I am Isaiah Thomas, a software developer in Arizona. I just graduated from A
 
 I built a reusable game engine library in C#. I also build shaders, tools, and web services, and I spent three semesters as an undergraduate teaching assistant for game development courses, helping students build mechanics and systems for their final projects.
 
-At Arizona State University I worked with General Dynamics Mission Systems on ReportAssist, an AI powered workflow that boosts productivity for engineers and technical writers completing engineering documentation.
+At Arizona State University I worked with General Dynamics Mission Systems on [ReportAssist](https://github.com/Pokanoise/ReportAssist), an AI powered, high-assurance workflow that boosts productivity for engineers and technical writers completing engineering documentation, with a human reviewer in control and auditable output across five document types.
 
 ## What I am into
 - Game engine systems, shaders, and procedural generation
