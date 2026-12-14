@@ -2,11 +2,18 @@ Hi, I am Isaiah Thomas, a software developer in Arizona. I just graduated from A
 
 I built a reusable game engine library in C#. I also build shaders, tools, and web services, and I spent three semesters as an undergraduate teaching assistant for game development courses, helping students build mechanics and systems for their final projects.
 
-## What I am proud of
-- [Cellular Shading for Organic Topology](https://github.com/Pokanoise/HLSL-Shader-Studies): Worley noise procedural shading in HLSL, with an implementation guide I wrote
-- [MonoGame Component Engine](https://github.com/Pokanoise/MonoGame-Component-Engine): a reusable C# entity-component engine with physics, pathfinding, and a city builder game
-- [Online Marketplace](https://github.com/Pokanoise/Online-Marketplace): team storefront in ASP.NET and C# with WCF services, staff dashboard, and a custom captcha. [Live demo](https://pokanoise.github.io/Online-Marketplace/)
-- [Cropland Analysis](https://github.com/Pokanoise/Cropland-Analysis): plain English questions turned into safe SQL over PostgreSQL and PostGIS
+## What I am into
+- Game engine systems, shaders, and procedural generation
+- Emergent AI behavior in games. I want to work on AI that lives in games, not AI that replaces the people who work on them
+- Evolutionary programming, systems that adapt and surprise you
+- Tools that help other developers build faster
+- Computer forensics and security
+
+## What I am working toward
+- A tools, engine, or AI programming role in games
+- Going deeper in C++ and systems programming
+- Exploring evolutionary and emergent systems in my own projects
+- I want to make life easier for those around me
 
 ## Tools I use
 - C#, C++, Python, JavaScript, SQL, HLSL
