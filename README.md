@@ -7,7 +7,7 @@ At Arizona State University I worked with General Dynamics Mission Systems on [R
 ## What I am into
 - Game engine systems, shaders, and procedural generation
 - Emergent AI behavior in games. I want to work on AI that lives in games, not AI that replaces the people who work on them
-- AI driven workflows, and understanding AI agents as they become the new way software gets built
+- AI driven workflows, and AI agents becoming a powerful tool to assist engineers in development
 - Evolutionary programming, systems that adapt and surprise you
 - Tools that help other developers build faster
 - UX and UI that make things accessible for people. I highly value design that anyone can use
