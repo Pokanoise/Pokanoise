@@ -17,7 +17,7 @@ My favorite project so far is [Cellular Shading for Organic Topology](https://gi
 - Computer forensics and security
 
 ## What I am working toward
-- A tools, engine, or AI programming role in games
+- A tools, engine, AI, gameplay, or graphics programming role in games
 - Going deeper in C++ and systems programming
 - Exploring evolutionary and emergent systems in my own projects
 - Understanding graphics programming and shader algorithms deeply enough to simulate living systems
