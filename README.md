@@ -6,7 +6,27 @@ At Arizona State University I worked with General Dynamics Mission Systems on my
 
 My favorite project so far is [Cellular Shading for Organic Topology](https://github.com/Pokanoise/HLSL-Shader-Studies), where I implemented Worley noise in HLSL from scratch for procedural coral, with vertex displacement, fractal octaves, and an L-system generating four coral species. I also wrote a step-by-step implementation guide for the algorithm, linked from that repo, because I want other people to be able to build it too. [Watch the demo](https://youtu.be/HZu5S9cZ9Pw).
 
-## Tech Stack
+## What I am into
+- Game engine systems, shaders, and procedural generation
+- Graphics programming and shader algorithms. I really love simulation
+- Emergent AI behavior in games. I want to work on AI that lives in games, not AI that replaces the people who work on them
+- AI driven workflows, and AI agents becoming a powerful tool to assist engineers in development
+- Evolutionary programming, systems that adapt and surprise you
+- Tools that help other developers build faster
+- UX and UI that make things accessible for people. I highly value design that anyone can use
+- Computer forensics and security
+
+## What I am working toward
+- A tools, engine, AI, gameplay, or graphics programming role in games
+- Going deeper in C++ and systems programming
+- Exploring evolutionary and emergent systems in my own projects
+- Understanding graphics programming and shader algorithms deeply enough to simulate living systems
+- Understanding AI agents deeply enough to build with them and build them well
+- I want to make life easier for those around me
+
+## Tools I use
+- C#, C++, Python, JavaScript, SQL, HLSL
+- MonoGame, Unity, ASP.NET, WCF, PostgreSQL, Docker
 
 ### Languages
 
@@ -37,25 +57,3 @@ My favorite project so far is [Cellular Shading for Organic Topology](https://gi
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-
-## What I am into
-- Game engine systems, shaders, and procedural generation
-- Graphics programming and shader algorithms. I really love simulation
-- Emergent AI behavior in games. I want to work on AI that lives in games, not AI that replaces the people who work on them
-- AI driven workflows, and AI agents becoming a powerful tool to assist engineers in development
-- Evolutionary programming, systems that adapt and surprise you
-- Tools that help other developers build faster
-- UX and UI that make things accessible for people. I highly value design that anyone can use
-- Computer forensics and security
-
-## What I am working toward
-- A tools, engine, AI, gameplay, or graphics programming role in games
-- Going deeper in C++ and systems programming
-- Exploring evolutionary and emergent systems in my own projects
-- Understanding graphics programming and shader algorithms deeply enough to simulate living systems
-- Understanding AI agents deeply enough to build with them and build them well
-- I want to make life easier for those around me
-
-## Tools I use
-- C#, C++, Python, JavaScript, SQL, HLSL
-- MonoGame, Unity, ASP.NET, WCF, PostgreSQL, Docker
