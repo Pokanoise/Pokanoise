@@ -25,8 +25,6 @@ My favorite project so far is [Cellular Shading for Organic Topology](https://gi
 - I want to make life easier for those around me
 
 ## Tools I use
-- C#, C++, Python, JavaScript, SQL, HLSL
-- MonoGame, Unity, ASP.NET, WCF, PostgreSQL, Docker
 
 ### Languages
 
