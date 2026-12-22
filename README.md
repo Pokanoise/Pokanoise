@@ -15,6 +15,7 @@ My favorite project so far is [Cellular Shading for Organic Topology](https://gi
 - Tools that help other developers build faster
 - UX and UI that make things accessible for people. I highly value design that anyone can use
 - Computer forensics and security
+- Theoretical computer science and computational problems, especially where algorithms meet graphics, simulation, and machine learning
 
 ## What I am working toward
 - A tools, engine, AI, gameplay, or graphics programming role in games
