@@ -1,3 +1,5 @@
+Portfolio: [pokanoise.github.io](https://pokanoise.github.io/)
+
 Hi, I am Isaiah Thomas, a software developer in Arizona. I just graduated from Arizona State University with a B.S. in Computer Science, with certificates in Computer Gaming and Artificial Intelligence and Digital Media.
 
 I built a reusable game engine library in C#. I also build shaders, tools, and web services, and I spent three semesters as an undergraduate teaching assistant for game development courses, helping students build mechanics and systems for their games and final projects.
